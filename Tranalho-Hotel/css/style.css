@@ -1,0 +1,335 @@
+ /* padrão de computador*/
+ * {
+         color: #e6d561;
+ }
+
+ @media (max-width: 4000px) {
+         .logo {
+                 width: 200px;
+                 height: 125px;
+                 border-radius: 15px;
+         }
+
+         .SecCabecalho h1 {
+                 color: rgb(255, 255, 255);
+                 font-size: 20px;
+         }
+
+
+         .DivInternaTel {
+                 background-color: rgb(213, 213, 14);
+                 border-radius: 14px;
+                 margin-top: 25%;
+                 width: 95%;
+         }
+
+
+         .DivInternaAcomoda {
+                 background-color: rgb(213, 60, 213);
+                 border-radius: 14px;
+                 margin-top: 25%;
+                 width: 95%;
+         }
+
+         .ImgDivInternaTel {
+                 width: 20%;
+                 margin-right: 50%;
+         }
+
+         .DivInternaWtz {
+                 background-color: rgba(17, 173, 157, 0.462);
+                 border-radius: 14px;
+                 margin-top: 25%;
+                 width: 95%;
+         }
+
+         .ImgDivInternaWtz {
+                 width: 20%;
+                 margin-right: 50%;
+         }
+
+         /*DivImgCentral*/
+         .DivImgCentral {
+                 background-color: #C2E4F0;
+         }
+
+         .DivImgCentral img {
+                 width: 800px;
+                 height: 500px;
+         }
+
+         /*FAIXA*/
+         .DivFaixa {
+                 background-color: rgb(114, 204, 10);
+                 width: 100%;
+                 height: 5%;
+                 padding-top: 0.3%;
+         }
+
+         .DivFaixa h1 {
+                 text-align: center;
+                 font-size: 35px;
+                 /* font-family: "Alegreya SC", Sans-serif;*/
+                 font-weight: 600;
+                 color: #FFFFFF;
+         }
+
+         /*LISTRA*/
+         .DivListra {
+                 align-items: center;
+                 background-color: rgb(114, 204, 10);
+                 border-radius: 25px;
+                 height: 50px;
+                 width: 1000px;
+                 margin-top: 5%;
+         }
+
+         .DivListra h1 {
+
+                 font-size: 30px;
+                 padding-top: 1%;
+                 color: white;
+         }
+
+         /*------------------------------------------------------------SELECT-------------------------------------------*/
+
+         .SecSelect {
+                 margin-top: 20px;
+                 margin-left: 250px;
+                 padding: 0px 38px 14px 0px;
+
+         }
+
+         .SecSelect h1 {
+                 margin-bottom: 20px;
+                 color: #F05DA0;
+         }
+
+         .SecSelect div {
+                 margin-right: 30px;
+
+         }
+
+         .SecSelect option {
+                 color: #F05DA0;
+         }
+
+         .SecSelect input {
+                 color: #F05DA0;
+         }
+
+         .SecSelect select {
+                 color: #F05DA0;
+         }
+
+         .Selecionar {
+                 border-radius: 8px;
+                 font-family: 'Futura Std', sans-serif;
+                 font-size: 16px;
+                 line-height: 21px;
+                 background: #F7F7F7;
+                 box-shadow: 0px 0px 4px #0000001A;
+                 border: 1px solid #0000001a;
+         }
+
+         .Data {
+                 border-radius: 8px;
+                 font-family: 'Futura Std', sans-serif;
+                 font-size: 16px;
+                 line-height: 21px;
+                 background: #F7F7F7;
+                 box-shadow: 0px 0px 4px #0000001A;
+                 border: 1px solid #0000001a;
+         }
+
+         .Selecionar {
+                 height: 30px;
+                 width: 200px;
+         }
+
+         /*ACOMODAÇOES*/
+         .DivSecAcomodacoes {
+                 background-color: aliceblue;
+                 height: 550px;
+                 margin-bottom: 25px;
+                 border: 5px solid #e9db1d;
+                 border-radius: 25px;
+                 /*padding-top: 130px;*/
+                 height: 800px;
+                 margin-bottom: 25px;
+                 background-size: cover;
+                 /* linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));*/
+         }
+
+         main {
+                 background-color: #C2E4F0;
+         }
+
+         .SecAcomodacoes h1 {
+                 margin-left: 12px;
+                 margin-right: 122px;
+                 padding-top: 5px;
+                 font-family: "Alegreya SC", Sans-serif;
+                 font-size: 20px;
+                 font-weight: 400;
+                 color: #F05DA0;
+         }
+
+         .SecAcomodacoes p {
+                 padding-top: 13px;
+                 text-align: justify;
+                 font-family: "Alegreya SC", Sans-serif;
+                 font-size: 16px;
+                 font-weight: 400;
+                 color: #F0985D;
+         }
+
+         .SecAcomodacoes h2 {
+                 padding-top: 25px;
+                 text-align: center;
+                 font-family: "Alegreya SC", Sans-serif;
+                 font-size: 17px;
+                 font-weight: 400;
+                 color: #6ccd2f;
+         }
+
+         .SecAcomodacoes img {
+                 width: 600px;
+                 border-radius: 14px;
+                 margin-top: 10px;
+                 height: 400px;
+         }
+
+         /*----------------------------------------------------------------------------------------------------*/
+         .DivEntreContato {
+                 max-width: 800px;
+                 margin: 40px auto;
+                 background-color: #C2E4F0;
+                 text-align: center;
+         }
+
+         .DivEntreContato h2 {
+                 margin-bottom: 10px;
+                 color: #F05DA0;
+                 font-family: "Alegreya SC", Sans-serif;
+                 font-size: 20px;
+         }
+
+         .DivEntreContato p {
+                 font-size: 14px;
+                 margin-bottom: 30px;
+                 color: #F05DA0;
+                 font-family: "Alegreya SC", Sans-serif;
+                 font-size: 20px;
+         }
+
+         .DivEntreContato form {
+                 display: flex;
+                 flex-direction: column;
+                 gap: 15px;
+
+
+         }
+
+         .DivEntreContato .linha {
+                 display: flex;
+                 gap: 10px;
+                 flex-wrap: wrap;
+                 justify-content: center;
+
+         }
+
+         .DivEntreContato input,
+         textarea {
+                 padding: 10px;
+                 border: none;
+                 border-radius: 8px;
+                 width: 30%;
+                 min-width: 200px;
+                 color: #F05DA0;
+                 font-family: "Alegreya SC", Sans-serif;
+                 font-size: 15px;
+         }
+
+         .DivEntreContato textarea {
+                 width: 90%;
+                 height: 100px;
+                 resize: none;
+                 margin-left: 5%;
+                 font-family: "Alegreya SC", Sans-serif;
+                 font-size: 15px;
+         }
+
+         .DivEntreContato button {
+                 background-color: white;
+                 color: #F05DA0;
+                 border: none;
+                 padding: 10px 20px;
+                 border-radius: 8px;
+                 cursor: pointer;
+                 font-weight: bold;
+                 width: 200px;
+                 margin: 10px auto;
+                 font-family: "Alegreya SC", Sans-serif;
+                 font-size: 15px;
+         }
+
+         /*----------------------------------------------------------------------------------------------------*/
+
+
+         .SectionTelefones {
+                 background-color: #fff;
+                 padding: 30px 10px;
+         }
+
+         .SectionTelefones h2 {
+                 text-align: center;
+                 color: #F05DA0;
+                 font-family: "Alegreya SC", Sans-serif;
+                 margin-bottom: 20px;
+                 font-size: 35px;
+         }
+
+         .SectionTelefones .lista-telefones {
+                 display: flex;
+                 justify-content: center;
+                 gap: 30px;
+         }
+
+         .SectionTelefones .lista-telefones ul {
+                 list-style: none;
+                 padding: 0;
+                 margin: 0;
+                 text-align: left;
+         }
+
+         .SectionTelefones .lista-telefones li {
+                 background-color: #C2E4F0;
+                 color: white;
+                 padding: 8px 12px;
+                 border-radius: 5px;
+                 margin: 5px 0;
+                 display: flex;
+                 align-items: center;
+                 gap: 5px;
+         }
+         .DivFooter{
+                align-items: center;
+         }
+
+         .DivFooter p {
+                 color: #F05DA0;
+                 font-family: "Alegreya SC", Sans-serif;
+                 background-color: #fff;
+
+                 font-size: 14px;
+                 padding: 20px;
+         }
+
+ }
+
+ /* padrão de tablet*/
+ @media (max-width: 768px) {}
+
+ /*padrão de celular*/
+ @media (max-width: 576px) {}
